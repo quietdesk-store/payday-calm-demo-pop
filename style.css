@@ -870,3 +870,6 @@ html:root header.brand{background-color:#B70D51!important;color:#FFF8E6!importan
 html:root header.brand{background-size:min(214px,54vw) auto,100% auto!important;background-position:14px 148px,center 114px!important}
 html.tight:root header.brand{background-position:14px 48px,center 14px!important}
 html:root #view .card.hero .big,html:root #view .card.hero .big.over{background:transparent!important}
+
+/* 2026-11-27 お試し版の「製品版を入手」が濃い赤の帯で読めないのを直す */
+html:root .demobar a{color:#FFF6E2!important;text-decoration:underline}
